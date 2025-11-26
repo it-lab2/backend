@@ -1,0 +1,16 @@
+allOf:
+  - $ref: '#/components/schemas/OAuth2CallbackKey'
+  - type: object
+    required:
+      - attributes
+    properties:
+      attributes:
+        type: object
+        required:
+          - code
+          - state
+        properties:
+          code:
+            type: string
+          state:
+            type: string

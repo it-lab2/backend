@@ -1,0 +1,13 @@
+allOf:
+  - $ref: "#/components/schemas/EmailKey"
+  - type: object
+    required:
+      - attributes
+    properties:
+      attributes:
+        type: object
+        required:
+          - email
+        properties:
+          email:
+            type: string

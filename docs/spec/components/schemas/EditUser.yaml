@@ -1,0 +1,11 @@
+allOf:
+  - $ref: '#/components/schemas/EditUserKey'
+  - type: object
+    required:
+      - attributes
+    properties:
+      attributes:
+        type: object
+        properties:
+          new_name:
+            type: string

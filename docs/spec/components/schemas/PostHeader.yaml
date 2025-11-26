@@ -1,0 +1,40 @@
+allOf:
+  - $ref: '#/components/schemas/PostHeaderKey'
+  - type: object
+    required:
+      - attributes
+    properties:
+      attributes:
+        type: object
+        required:
+          - title
+          - starred
+          - status
+        properties:
+          title:
+            type: string
+          tx_hash:
+            type: string
+          tx_timestamp:
+            type: integer
+          starred:
+            type: boolean
+          status:
+            type: string
+            enum:
+              - new
+              - pending
+              - confirmed
+              - failed
+      relationships:
+        type: object
+        required:
+          - author
+        properties:
+          author:
+            type: object
+            required:
+              - data
+            properties:
+              data:
+                $ref: '#/components/schemas/UserKey'

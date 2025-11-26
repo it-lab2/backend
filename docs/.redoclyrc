@@ -1,0 +1,7 @@
+apiTitle: backend
+splitSpec: true
+codeSamples: false
+swaggerUI: true
+travis: true
+repo: it-lab2/backend
+oasVersion: 1.0.0
